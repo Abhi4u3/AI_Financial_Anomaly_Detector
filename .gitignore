@@ -1,0 +1,7 @@
+data/
+*.csv
+*.npy
+*.h5
+*.joblib
+venv/
+__pycache__/
